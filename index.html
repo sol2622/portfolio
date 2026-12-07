@@ -12,182 +12,136 @@
   <meta property="og:title" content="박진우 — 포트폴리오">
   <meta property="og:description" content="박진우의 개인 개발 포트폴리오. 크리스마스 초대장, 쉬운 계산기, 상품 운영 도구.">
   <meta property="og:url" content="https://portfolio.hubcloud.cloud/">
-  <meta property="og:image" content="https://portfolio.hubcloud.cloud/assets/projects/xmas-invite-desktop.jpg">
+  <meta property="og:image" content="https://portfolio.hubcloud.cloud/assets/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="박진우 — 포트폴리오">
   <meta name="twitter:description" content="박진우의 개인 개발 포트폴리오. 크리스마스 초대장, 쉬운 계산기, 상품 운영 도구.">
-  <meta name="twitter:image" content="https://portfolio.hubcloud.cloud/assets/projects/xmas-invite-desktop.jpg">
+  <meta name="twitter:image" content="https://portfolio.hubcloud.cloud/assets/og.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&amp;display=swap">
 
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
-  <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.4"/>
-  <circle cx="16" cy="16" r="11.5" fill="none" stroke="currentColor" stroke-width="0.7" opacity="0.5"/>
-  <text x="16" y="21" text-anchor="middle" font-size="13" font-family="Noto Serif KR, serif" fill="currentColor" font-weight="700">진</text>
-</svg><span>박진우</span></a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" autocomplete="off">
-      <label class="nav-burger" for="nav-toggle">메뉴</label>
-      <nav class="nav" aria-label="주요">
-      <a href="/#work" aria-current="page">작업</a>
-      <a href="/#about">소개</a>
-      <a href="/#contact">연락</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <nav class="crumbs" aria-label="경로">
+        <span class="current">박진우</span>
+      </nav>
+      <nav class="top-links" aria-label="주요">
+        <a href="/#work" aria-current="page">작업</a>
+        <a href="/#about">소개</a>
+        <a href="/#contact">연락</a>
       </nav>
     </div>
   </header>
 
+  <div class="cover cover-grad" role="presentation"></div>
   <main id="main">
-    <section class="hero">
-      <div class="wrap">
-        <p class="hero-kicker">Portfolio</p>
-        <h1>박진우</h1>
-        <p class="hero-lead">웹과 Cloudflare 위에서 초대장, 계산기 같은 개인 사이트를 만들고, 업무에서는 상품 운영의 반복 작업을 줄이는 도구를 만들고 있습니다.</p>
-        <div class="hero-links">
-          <a class="btn" href="#work">선택된 작업 보기</a>
-          <a class="btn btn-ghost" href="https://github.com/sol2622">GitHub</a>
+    <div class="page">
+      <h1 class="page-title">박진우</h1>
+      <p class="lede">웹과 Cloudflare 위에서 초대장, 계산기 같은 개인 사이트를 만들고, 업무에서는 상품 운영의 반복 작업을 줄이는 도구를 만들고 있습니다.</p>
+
+      <div class="props" id="contact">
+        <div class="prop">
+          <div class="prop-key">이메일</div>
+          <div class="prop-val"><a href="mailto:pjwyouwow22@gmail.com">pjwyouwow22@gmail.com</a></div>
+        </div>
+        <div class="prop">
+          <div class="prop-key">GitHub</div>
+          <div class="prop-val"><a href="https://github.com/sol2622">github.com/sol2622</a></div>
+        </div>
+        <div class="prop">
+          <div class="prop-key">사이트</div>
+          <div class="prop-val"><a href="https://portfolio.hubcloud.cloud">portfolio.hubcloud.cloud</a></div>
         </div>
       </div>
-    </section>
 
-    <section class="section" id="work">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>선택된 작업</h2>
-          <p class="section-note">라이브 데모가 있는 개인 프로젝트를 앞에 두었습니다.</p>
-        </div>
-
-        <div class="card-grid">
-          <article class="card card-feature">
-            <a class="card-link" href="/projects/xmas-party.html">
-              <div class="card-media">
-                <img src="/assets/projects/xmas-invite-desktop.jpg" alt="분홍 배경 위에 붉은 실로 봉인된 크림색 초대장 봉투">
-              </div>
-              <div class="card-body">
-                <p class="eyebrow">2026 · 개인 프로젝트 · 대표작</p>
-                <h3 class="card-title">크리스마스 홈파티 초대장</h3>
-                <p class="card-desc">슬러그별 초대장, 봉투 오프닝, RSVP와 방명록, 캔버스 미니게임을 Cloudflare Pages와 D1, R2로 한 사이트에서 운영합니다.</p>
-                <div class="tag-row">
-                  <span class="tag">Cloudflare Pages</span>
-                  <span class="tag">Functions</span>
-                  <span class="tag">D1</span>
-                  <span class="tag">R2</span>
-                  <span class="tag">Canvas</span>
-                </div>
-              </div>
-            </a>
-          </article>
-
-          <article class="card">
-            <a class="card-link" href="/projects/calculators.html">
-              <div class="card-media media-top">
-                <img src="/assets/projects/calc-home-desktop.jpg" alt="베이지 배경의 쉬운 계산기 화면. 사칙연산 버튼과 사용 안내">
-              </div>
-              <div class="card-body">
-                <p class="eyebrow">2026 · 개인 프로젝트</p>
-                <h3 class="card-title">쉬운 계산기</h3>
-                <p class="card-desc">설치와 계정 없이 브라우저에서 퍼센트, 더치페이, 적금을 계산합니다. 입력한 숫자는 서버로 보내지 않습니다.</p>
-                <div class="tag-row">
-                  <span class="tag">HTML/CSS/JS</span>
-                  <span class="tag">Cloudflare Pages</span>
-                </div>
-              </div>
-            </a>
-          </article>
-
-          <article class="card card-text">
-            <a class="card-link" href="/projects/image-pipeline.html">
-              <div class="card-body">
-                <p class="eyebrow">업무 도구 · 화면 비공개</p>
-                <h3 class="card-title">대량 상품 이미지 처리 파이프라인</h3>
-                <p class="card-desc">이미지를 검색·검수·리사이즈하고 폴더 규칙에 맞춰 전송합니다. 메타데이터와 작업 로그를 남기고, 여러 작업 PC가 설정을 공유합니다.</p>
-                <div class="tag-row">
-                  <span class="tag">FastAPI</span>
-                  <span class="tag">React</span>
-                  <span class="tag">MongoDB</span>
-                  <span class="tag">YOLO</span>
-                </div>
-              </div>
-            </a>
-          </article>
-
-          <article class="card card-text">
-            <a class="card-link" href="/projects/size-guide.html">
-              <div class="card-body">
-                <p class="eyebrow">업무 도구 · 화면 비공개</p>
-                <h3 class="card-title">사이즈 가이드 편집기</h3>
-                <p class="card-desc">상품 사이즈 표를 편집하고, 표 정리와 일괄 검수를 자동화합니다. 쇼핑몰 채널에 맞는 사이즈 데이터와 카테고리별 표 생성을 지원합니다.</p>
-                <div class="tag-row">
-                  <span class="tag">Flask</span>
-                  <span class="tag">MongoDB</span>
-                  <span class="tag">BeautifulSoup</span>
-                  <span class="tag">Docker</span>
-                </div>
-              </div>
-            </a>
-          </article>
-
-          <article class="card card-text">
-            <a class="card-link" href="/projects/bg-remove.html">
-              <div class="card-body">
-                <p class="eyebrow">2025 · 개인 모듈 · 공개 저장소</p>
-                <h3 class="card-title">배경 제거 모듈</h3>
-                <p class="card-desc">PhotoRoom API를 Express와 LangChain 흐름에서 쓰기 쉽게 감싼 Node.js 모듈입니다. 파일·Base64 입력과 배치 처리를 지원합니다.</p>
-                <div class="tag-row">
-                  <span class="tag">Node.js</span>
-                  <span class="tag">PhotoRoom API</span>
-                </div>
-              </div>
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="wrap split">
+      <aside class="callout">
         <div>
-          <div class="section-head"><h2>소개</h2></div>
-          <div class="prose">
-            <p>안녕하세요, <strong>박진우</strong>입니다. 손님이 바로 쓸 수 있는 웹 페이지와, 운영 현장에서 반복되는 작업을 줄이는 내부 도구를 주로 만듭니다.</p>
-            <p>개인 프로젝트는 Cloudflare Pages 위에 올려 직접 운영합니다. 업무 도구는 저장소와 화면을 공개하지 않고, 이 사이트에는 기능과 기술 스택만 적었습니다.</p>
-            <p>경력과 소속은 아직 정리하지 못했습니다. 필요하시면 아래 연락처로 문의해 주세요.</p>
+          <p>라이브 데모가 있는 개인 프로젝트를 앞에 두었습니다. 업무 도구는 화면과 저장소를 공개하지 않고, 기능과 기술 스택만 적었습니다.</p>
+        </div>
+      </aside>
+
+      <h2 class="section-title" id="work">선택된 작업</h2>
+
+      <div class="gallery cols-3">
+        <a class="gal-card" href="/projects/xmas-party.html">
+          <div class="gal-thumb">
+            <img src="/assets/projects/xmas-invite-desktop.jpg" alt="분홍 배경 위에 붉은 실로 봉인된 크림색 초대장 봉투">
           </div>
-        </div>
-        <div id="contact">
-          <div class="section-head"><h2>연락</h2></div>
-          <ul class="contact-list">
-            <li>
-              <span>이메일</span>
-              <a href="mailto:pjwyouwow22@gmail.com">pjwyouwow22@gmail.com</a>
-            </li>
-            <li>
-              <span>GitHub</span>
-              <a href="https://github.com/sol2622">github.com/sol2622</a>
-            </li>
-            <li>
-              <span>이 사이트</span>
-              <a href="https://portfolio.hubcloud.cloud">portfolio.hubcloud.cloud</a>
-            </li>
-          </ul>
-        </div>
+          <div class="gal-body">
+            <h3 class="gal-title">크리스마스 홈파티 초대장</h3>
+            <p class="gal-desc">슬러그별 초대장, 봉투 오프닝, RSVP와 방명록, 캔버스 미니게임.</p>
+            <div class="gal-tags">
+              <span class="tag tag-blue">Cloudflare Pages</span><span class="tag tag-blue">Functions</span><span class="tag tag-purple">D1</span><span class="tag tag-purple">R2</span><span class="tag tag-orange">Canvas</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="gal-card" href="/projects/calculators.html">
+          <div class="gal-thumb top">
+            <img src="/assets/projects/calc-home-desktop.jpg" alt="베이지 배경의 쉬운 계산기 화면. 사칙연산 버튼과 사용 안내">
+          </div>
+          <div class="gal-body">
+            <h3 class="gal-title">쉬운 계산기</h3>
+            <p class="gal-desc">브라우저에서 퍼센트, 더치페이, 적금을 계산합니다.</p>
+            <div class="gal-tags">
+              <span class="tag tag-gray">HTML/CSS/JS</span><span class="tag tag-blue">Cloudflare Pages</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="gal-card" href="/projects/image-pipeline.html">
+          <div class="gal-thumb gal-ph" aria-hidden="true"><span>이미지</span></div>
+          <div class="gal-body">
+            <h3 class="gal-title">대량 상품 이미지 처리 파이프라인</h3>
+            <p class="gal-desc">검색·검수·리사이즈·전송과 작업 로그. 화면 비공개.</p>
+            <div class="gal-tags">
+              <span class="tag tag-green">FastAPI</span><span class="tag tag-blue">React</span><span class="tag tag-green">MongoDB</span><span class="tag tag-yellow">YOLO</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="gal-card" href="/projects/size-guide.html">
+          <div class="gal-thumb gal-ph" aria-hidden="true"><span>사이즈</span></div>
+          <div class="gal-body">
+            <h3 class="gal-title">사이즈 가이드 편집기</h3>
+            <p class="gal-desc">사이즈 표 편집, 자동 정리, 일괄 검수. 화면 비공개.</p>
+            <div class="gal-tags">
+              <span class="tag tag-green">Flask</span><span class="tag tag-green">MongoDB</span><span class="tag tag-orange">BeautifulSoup</span><span class="tag tag-blue">Docker</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="gal-card" href="/projects/bg-remove.html">
+          <div class="gal-thumb gal-ph" aria-hidden="true"><span>배경</span></div>
+          <div class="gal-body">
+            <h3 class="gal-title">배경 제거 모듈</h3>
+            <p class="gal-desc">PhotoRoom API를 Express와 LangChain 흐름에 붙이기 쉽게 감쌌습니다.</p>
+            <div class="gal-tags">
+              <span class="tag tag-green">Node.js</span><span class="tag tag-pink">PhotoRoom API</span>
+            </div>
+          </div>
+        </a>
       </div>
-    </section>
+
+      <h2 class="section-title" id="about">소개</h2>
+      <div class="prose">
+        <p>안녕하세요, <strong>박진우</strong>입니다. 손님이 바로 쓸 수 있는 웹 페이지와, 운영 현장에서 반복되는 작업을 줄이는 내부 도구를 주로 만듭니다.</p>
+        <p>개인 프로젝트는 Cloudflare Pages 위에 올려 직접 운영합니다. 업무 도구는 저장소와 화면을 공개하지 않고, 이 사이트에는 기능과 기술 스택만 적었습니다.</p>
+        <p>경력과 소속은 아직 정리하지 못했습니다. 필요하시면 위 연락처로 문의해 주세요.</p>
+      </div>
+    </div>
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-inner">
+    <div class="footer-inner">
       <p>© 2026 박진우</p>
       <p>
         <a href="https://github.com/sol2622">GitHub</a>

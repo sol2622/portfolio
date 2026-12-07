@@ -23,50 +23,65 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&amp;display=swap">
 
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
-  <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.4"/>
-  <circle cx="16" cy="16" r="11.5" fill="none" stroke="currentColor" stroke-width="0.7" opacity="0.5"/>
-  <text x="16" y="21" text-anchor="middle" font-size="13" font-family="Noto Serif KR, serif" fill="currentColor" font-weight="700">진</text>
-</svg><span>박진우</span></a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" autocomplete="off">
-      <label class="nav-burger" for="nav-toggle">메뉴</label>
-      <nav class="nav" aria-label="주요">
-      <a href="/#work" aria-current="page">작업</a>
-      <a href="/#about">소개</a>
-      <a href="/#contact">연락</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <nav class="crumbs" aria-label="경로">
+        <a href="/">박진우</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current">크리스마스 홈파티 초대장</span>
+      </nav>
+      <nav class="top-links" aria-label="주요">
+        <a href="/#work" aria-current="page">작업</a>
+        <a href="/#about">소개</a>
+        <a href="/#contact">연락</a>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="study">
-    <div class="wrap page-title">
-      <a class="back" href="/#work">← 선택된 작업</a>
-      <p class="eyebrow">2026 · 개인 프로젝트 · 대표작</p>
-      <h1>크리스마스 홈파티 초대장</h1>
+  <div class="cover cover-img">
+    <img src="/assets/projects/xmas-invite-desktop.jpg" alt="">
+  </div>
+  <main id="main">
+    <div class="page">
+      <h1 class="page-title">크리스마스 홈파티 초대장</h1>
       <p class="lede">여러 초대장을 한 사이트에서 열고, 봉투를 열어 들어가는 손님 흐름에 RSVP, 방명록, 캔버스 미니게임을 붙인 웹 초대장입니다.</p>
-      <dl class="meta-row">
-        <div><dt>역할</dt><dd>기획 · 디자인 · 개발</dd></div>
-        <div><dt>스택</dt><dd>JavaScript, Canvas, Cloudflare Pages, Functions, D1, R2</dd></div>
-        <div><dt>데모</dt><dd>공개 라이브</dd></div>
-      </dl>
-      <div class="hero-links" style="margin-top:1.3rem">
-        <a class="btn" href="https://invite.hubcloud.cloud/i/xmas-2026">초대장 열기</a>
-        <a class="btn btn-ghost" href="https://invite.hubcloud.cloud/game-test">게임 테스트</a>
-      </div>
-    </div>
 
-    <div class="wrap">
+      <div class="props">
+        <div class="prop">
+          <div class="prop-key">역할</div>
+          <div class="prop-val">기획 · 디자인 · 개발</div>
+        </div>
+        <div class="prop">
+          <div class="prop-key">기간</div>
+          <div class="prop-val"><span class="tag tag-gray">2026</span></div>
+        </div>
+        <div class="prop">
+          <div class="prop-key">스택</div>
+          <div class="prop-val"><span class="tag tag-yellow">JavaScript</span><span class="tag tag-orange">Canvas</span><span class="tag tag-blue">Cloudflare Pages</span><span class="tag tag-blue">Functions</span><span class="tag tag-purple">D1</span><span class="tag tag-purple">R2</span></div>
+        </div>
+        <div class="prop">
+          <div class="prop-key">링크</div>
+          <div class="prop-val">
+            <a href="https://invite.hubcloud.cloud/i/xmas-2026">초대장</a>
+            <span class="faint-sep" aria-hidden="true">·</span>
+            <a href="https://invite.hubcloud.cloud/game-test">게임 테스트</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="callout">
+        <div>
+          <p>공개 주소만 안내합니다. 비공개 저장소와 관리 화면 경로는 적지 않았습니다.</p>
+        </div>
+      </aside>
+
+      <h2 class="section-title">화면</h2>
       <div class="shot-grid cols-2">
         <figure class="shot">
           <img src="/assets/projects/xmas-invite-desktop.jpg" alt="봉인된 초대장 봉투와 ‘눌러서 열어 주세요’ 안내">
@@ -85,43 +100,35 @@
           <figcaption>참석 여부(RSVP)와 방명록.</figcaption>
         </figure>
       </div>
-      <figure class="shot" style="margin-bottom:3rem">
+      <figure class="shot" style="margin-top:0.75rem">
         <img src="/assets/projects/xmas-game-clip-desktop.jpg" alt="밤하늘과 눈이 내리는 산타 뛰어오르기 게임과 랭킹">
         <figcaption>초대장 안의 캔버스 미니게임 ‘산타 뛰어오르기’. 장애물을 피하고 아이템을 모아 점수를 남깁니다.</figcaption>
       </figure>
 
-      <h2>문제</h2>
-      <p>홈파티 안내를 메신저 공지와 스프레드시트로 나누면 참석 여부와 방명록이 흩어집니다. 테마가 다른 초대장을 만들 때마다 페이지를 새로 짜는 것도 부담이었습니다.</p>
-
-      <h2>해결</h2>
-      <ul>
-        <li>주소의 슬러그(<code>/i/…</code>)로 여러 초대장을 한 사이트에서 제공합니다. 크리스마스 외에 다른 테마 프리셋도 같은 구조로 열 수 있습니다.</li>
-        <li>손님은 봉투를 열어 커버, 일시·장소, 참석 여부, 방명록까지 한 흐름으로 봅니다. 방명록은 작성자가 나중에 수정하거나 지울 수 있습니다.</li>
-        <li>운영자는 초대장 설정과 참석·방명록을 관리하고, 필요한 자료를 내려받을 수 있습니다. 이미지는 객체 저장소에 올리고 사이트가 대신 보여 줍니다.</li>
-        <li>크리스마스 초대장에는 캔버스 점프 게임을 넣었습니다. 아이템·난이도 같은 수치는 운영 설정으로 조정할 수 있고, 점수는 랭킹으로 남습니다.</li>
-        <li>정적 페이지와 서버 로직을 Cloudflare Pages와 Pages Functions로 배포하고, 데이터는 D1, 미디어는 R2를 씁니다.</li>
-      </ul>
-
-      <h2>스택</h2>
-      <ul class="stack-list">
-        <li>HTML / CSS / JavaScript</li>
-        <li>Canvas 게임</li>
-        <li>Cloudflare Pages</li>
-        <li>Pages Functions</li>
-        <li>D1</li>
-        <li>R2</li>
-      </ul>
-
-      <h2>데모</h2>
-      <p>공개 주소만 안내합니다. 비공개 저장소와 관리 화면 경로는 적지 않습니다.</p>
-      <div class="hero-links">
-        <a class="btn" href="https://invite.hubcloud.cloud/i/xmas-2026">https://invite.hubcloud.cloud/i/xmas-2026</a>
-        <a class="btn btn-ghost" href="https://invite.hubcloud.cloud/game-test">게임 테스트</a>
+      <div class="toggles">
+        <details class="tog" open>
+          <summary>문제</summary>
+          <div class="tog-body">
+            <p>홈파티 안내를 메신저 공지와 스프레드시트로 나누면 참석 여부와 방명록이 흩어집니다. 테마가 다른 초대장을 만들 때마다 페이지를 새로 짜는 것도 부담이었습니다.</p>
+          </div>
+        </details>
+        <details class="tog" open>
+          <summary>해결</summary>
+          <div class="tog-body">
+            <ul>
+              <li>주소의 슬러그(<code>/i/…</code>)로 여러 초대장을 한 사이트에서 제공합니다. 크리스마스 외에 다른 테마 프리셋도 같은 구조로 열 수 있습니다.</li>
+              <li>손님은 봉투를 열어 커버, 일시·장소, 참석 여부, 방명록까지 한 흐름으로 봅니다. 방명록은 작성자가 나중에 수정하거나 지울 수 있습니다.</li>
+              <li>운영자는 초대장 설정과 참석·방명록을 관리하고, 필요한 자료를 내려받을 수 있습니다. 이미지는 객체 저장소에 올리고 사이트가 대신 보여 줍니다.</li>
+              <li>크리스마스 초대장에는 캔버스 점프 게임을 넣었습니다. 아이템·난이도 같은 수치는 운영 설정으로 조정할 수 있고, 점수는 랭킹으로 남습니다.</li>
+              <li>정적 페이지와 서버 로직을 Cloudflare Pages와 Pages Functions로 배포하고, 데이터는 D1, 미디어는 R2를 씁니다.</li>
+            </ul>
+          </div>
+        </details>
       </div>
     </div>
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-inner">
+    <div class="footer-inner">
       <p>© 2026 박진우</p>
       <p>
         <a href="https://github.com/sol2622">GitHub</a>
