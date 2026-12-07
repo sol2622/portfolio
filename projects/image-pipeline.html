@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>대량 상품 이미지 처리 파이프라인 — 박진우</title>
+  <meta name="description" content="상품 이미지 검색, 리사이즈, 전송, 로그를 다루는 내부 파이프라인. 화면은 공개하지 않습니다.">
+  <link rel="canonical" href="https://portfolio.hubcloud.cloud/projects/image-pipeline.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="박진우 포트폴리오">
+  <meta property="og:title" content="대량 상품 이미지 처리 파이프라인 — 박진우">
+  <meta property="og:description" content="상품 이미지 검색, 리사이즈, 전송, 로그를 다루는 내부 파이프라인. 화면은 공개하지 않습니다.">
+  <meta property="og:url" content="https://portfolio.hubcloud.cloud/projects/image-pipeline.html">
+  <meta property="og:image" content="https://portfolio.hubcloud.cloud/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="대량 상품 이미지 처리 파이프라인 — 박진우">
+  <meta name="twitter:description" content="상품 이미지 검색, 리사이즈, 전송, 로그를 다루는 내부 파이프라인. 화면은 공개하지 않습니다.">
+  <meta name="twitter:image" content="https://portfolio.hubcloud.cloud/assets/og.jpg">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&amp;display=swap">
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+  <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.4"/>
+  <circle cx="16" cy="16" r="11.5" fill="none" stroke="currentColor" stroke-width="0.7" opacity="0.5"/>
+  <text x="16" y="21" text-anchor="middle" font-size="13" font-family="Noto Serif KR, serif" fill="currentColor" font-weight="700">진</text>
+</svg><span>박진우</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" autocomplete="off">
+      <label class="nav-burger" for="nav-toggle">메뉴</label>
+      <nav class="nav" aria-label="주요">
+      <a href="/#work" aria-current="page">작업</a>
+      <a href="/#about">소개</a>
+      <a href="/#contact">연락</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="study">
+    <div class="wrap page-title">
+      <a class="back" href="/#work">← 선택된 작업</a>
+      <p class="eyebrow">업무 도구 · 화면·저장소 비공개</p>
+      <h1>대량 상품 이미지 처리 파이프라인</h1>
+      <p class="lede">운영자가 브라우저에서 상품 이미지를 검색하고, 리사이즈 방식을 고른 뒤, 폴더 규칙에 맞춰 전송하고 이력을 남기는 내부 웹 시스템입니다.</p>
+      <dl class="meta-row">
+        <div><dt>역할</dt><dd>설계 · 개발</dd></div>
+        <div><dt>스택</dt><dd>Python, FastAPI, Pillow, YOLO, React, Vite, MongoDB</dd></div>
+        <div><dt>데모</dt><dd>비공개</dd></div>
+      </dl>
+    </div>
+    <div class="wrap">
+      <h2>문제</h2>
+      <p>시즌마다 쌓이는 상품 이미지를 판매 채널 규격에 맞게 자르고, 정해진 폴더 구조로 옮기고, 이미 올라간 상품인지 가려 내는 작업은 수작업이면 실수가 나기 쉽습니다. 여러 사람이 같은 경로와 설정을 나눠 쓰는 일도 번거롭습니다.</p>
+
+      <h2>해결</h2>
+      <ul>
+        <li>파일명 규칙을 읽어 시즌·상품 코드 폴더를 만들거나, 지정한 위치로 이미지를 전송합니다. 선택한 이미지는 ZIP으로 받을 수 있습니다.</li>
+        <li>이미지마다 리사이즈 방식을 고를 수 있습니다. 가운데를 자르거나, 배경색을 채워 비율을 유지하거나, 가장자리를 다듬은 뒤 패딩하는 방식을 지원합니다. 키보드 단축키와 일괄 처리도 있습니다.</li>
+        <li>전송 전에 목적지별 미리보기로 경로와 파일 존재 여부를 검수합니다. 아직 갤러리가 비어 있는 신규 상품은 전송 전에 따로 확인할 수 있습니다.</li>
+        <li>원할 때 이미지 메타데이터를 MongoDB에 남기고, 전송 로그를 저장합니다. 로그는 완료·신규·업데이트 범위로 나눠 TXT나 엑셀로 내보냅니다.</li>
+        <li>기본 경로와 전송 경로, 데이터베이스 설정을 서버에 저장해 여러 작업 PC가 같은 값을 씁니다. 운영자용 전체 화면과, 경로를 숨긴 쉬운 사용 화면을 나눴습니다.</li>
+        <li>객체 탐지(YOLO)로 이미지 용도를 분류하고, 리사이즈 파라미터를 보조하는 모듈을 함께 둡니다.</li>
+      </ul>
+      <p class="note">내부 업무 도구입니다. 화면, 데이터, 브랜드명, 내부 주소, 저장소 링크는 공개하지 않습니다.</p>
+
+      <h2>스택</h2>
+      <ul class="stack-list">
+        <li>Python</li>
+        <li>FastAPI</li>
+        <li>Pillow</li>
+        <li>Ultralytics YOLO</li>
+        <li>OpenCV</li>
+        <li>React 18</li>
+        <li>Vite</li>
+        <li>MongoDB</li>
+      </ul>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 박진우</p>
+      <p>
+        <a href="https://github.com/sol2622">GitHub</a>
+        ·
+        <a href="mailto:pjwyouwow22@gmail.com">이메일</a>
+        ·
+        <a href="https://portfolio.hubcloud.cloud">portfolio.hubcloud.cloud</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

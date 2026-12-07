@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>배경 제거 모듈 — 박진우</title>
+  <meta name="description" content="PhotoRoom API를 Express와 LangChain 흐름에 붙이기 쉽게 만든 Node.js 모듈.">
+  <link rel="canonical" href="https://portfolio.hubcloud.cloud/projects/bg-remove.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="박진우 포트폴리오">
+  <meta property="og:title" content="배경 제거 모듈 — 박진우">
+  <meta property="og:description" content="PhotoRoom API를 Express와 LangChain 흐름에 붙이기 쉽게 만든 Node.js 모듈.">
+  <meta property="og:url" content="https://portfolio.hubcloud.cloud/projects/bg-remove.html">
+  <meta property="og:image" content="https://portfolio.hubcloud.cloud/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="배경 제거 모듈 — 박진우">
+  <meta name="twitter:description" content="PhotoRoom API를 Express와 LangChain 흐름에 붙이기 쉽게 만든 Node.js 모듈.">
+  <meta name="twitter:image" content="https://portfolio.hubcloud.cloud/assets/og.jpg">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&amp;display=swap">
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+  <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.4"/>
+  <circle cx="16" cy="16" r="11.5" fill="none" stroke="currentColor" stroke-width="0.7" opacity="0.5"/>
+  <text x="16" y="21" text-anchor="middle" font-size="13" font-family="Noto Serif KR, serif" fill="currentColor" font-weight="700">진</text>
+</svg><span>박진우</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" autocomplete="off">
+      <label class="nav-burger" for="nav-toggle">메뉴</label>
+      <nav class="nav" aria-label="주요">
+      <a href="/#work" aria-current="page">작업</a>
+      <a href="/#about">소개</a>
+      <a href="/#contact">연락</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="study">
+    <div class="wrap page-title">
+      <a class="back" href="/#work">← 선택된 작업</a>
+      <p class="eyebrow">2025 · 개인 모듈</p>
+      <h1>배경 제거 모듈</h1>
+      <p class="lede">PhotoRoom API를 Node.js에서 호출해, Express 서버나 LangChain 흐름에 붙이기 쉽게 만든 배경 제거 모듈입니다.</p>
+      <dl class="meta-row">
+        <div><dt>역할</dt><dd>개발</dd></div>
+        <div><dt>스택</dt><dd>Node.js, axios, PhotoRoom API</dd></div>
+        <div><dt>저장소</dt><dd>공개</dd></div>
+      </dl>
+      <div class="hero-links" style="margin-top:1.3rem">
+        <a class="btn" href="https://github.com/sol2622/bgremove-lchain">GitHub에서 보기</a>
+      </div>
+    </div>
+    <div class="wrap">
+      <h2>문제</h2>
+      <p>상품 이미지 배경을 지우는 API를 Express나 LangChain 파이프라인에 넣을 때마다 입력·출력 형식과 임시 파일 정리를 반복해서 붙여야 했습니다.</p>
+
+      <h2>해결</h2>
+      <ul>
+        <li>Base64나 파일 경로로 입력을 받고, PNG 또는 Base64로 결과를 돌려주는 클래스로 묶어 두었습니다.</li>
+        <li>Express용 처리와 LangChain용 처리, 여러 파일을 한 번에 돌리는 배치 처리를 제공합니다.</li>
+        <li>출력 경로를 직접 정하거나 디렉터리만 정하면 파일 이름을 자동으로 만들 수 있습니다. 임시 파일은 작업 후 정리할 수 있습니다.</li>
+      </ul>
+      <p class="note">라이브 데모는 없고, 사용법은 공개 저장소 README에 있습니다. API 키는 저장소에 포함하지 않습니다.</p>
+
+      <h2>스택</h2>
+      <ul class="stack-list">
+        <li>Node.js 20+</li>
+        <li>axios</li>
+        <li>PhotoRoom API</li>
+      </ul>
+
+      <h2>저장소</h2>
+      <div class="hero-links">
+        <a class="btn" href="https://github.com/sol2622/bgremove-lchain">https://github.com/sol2622/bgremove-lchain</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 박진우</p>
+      <p>
+        <a href="https://github.com/sol2622">GitHub</a>
+        ·
+        <a href="mailto:pjwyouwow22@gmail.com">이메일</a>
+        ·
+        <a href="https://portfolio.hubcloud.cloud">portfolio.hubcloud.cloud</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
